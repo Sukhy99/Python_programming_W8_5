@@ -1,8 +1,8 @@
-import login_lib
+import loginLib
 
 
 def userMenu(PUser: list) -> None:
-    
+
     while True:
         print("User menu:")
         print("1 - View profile")
@@ -39,17 +39,17 @@ def main() -> None:
         if Choice == "1":
             Username = input("Insert username: ")
             Password = input("Insert password: ")
-            if login_lib.login(Username, Password):
+            if loginLib.login(Username, Password):
                 print("Authentication successful!")
                 print()
-                userMenu(login_lib.viewProfile(Username))
+                userMenu(loginLib.viewProfile(Username))
                 continue
             print("Authentication failed!")
         
         elif Choice == "2":
             Username = input("Insert username: ")
             Password = input("Insert password: ")
-            login_lib.register(Username, Password)
+            loginLib.register(Username, Password)
             print("User registration completed!")
         
         elif Choice == "0":
